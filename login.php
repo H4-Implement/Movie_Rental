@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-// Example login logic (replace with your actual authentication)
+// USE THIS CREDENTIALS
 
 $adminUsername = 'admin';
 $adminPassword = 'adminpass';
